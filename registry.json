@@ -8,13 +8,17 @@
       "shortName": "Music",
       "author": "notchthing",
       "official": true,
-      "builtIn": true,
       "description": "Drop YouTube, Spotify, SoundCloud links or local audio files straight into your MacBook notch.",
       "repo": "jamesng-minhkhoi/notchthing",
       "latestVersion": "1.0.0",
       "minHostVersion": "2.0.0",
-      "permissions": ["files"],
-      "dropTypes": ["drop:url", "drop:audio"]
+      "permissions": [
+        "files"
+      ],
+      "dropTypes": [
+        "drop:url",
+        "drop:audio"
+      ]
     },
     {
       "id": "com.notchthing.focus-timer",
@@ -27,7 +31,10 @@
       "path": "plugins/focus-timer",
       "latestVersion": "1.0.0",
       "minHostVersion": "2.0.0",
-      "permissions": ["notifications", "mcp"],
+      "permissions": [
+        "notifications",
+        "mcp"
+      ],
       "dropTypes": []
     },
     {
@@ -41,7 +48,10 @@
       "path": "plugins/agent-monitor",
       "latestVersion": "1.0.0",
       "minHostVersion": "2.0.0",
-      "permissions": ["mcp", "notifications"],
+      "permissions": [
+        "mcp",
+        "notifications"
+      ],
       "dropTypes": []
     },
     {
@@ -55,8 +65,13 @@
       "path": "plugins/file-shelf",
       "latestVersion": "1.0.0",
       "minHostVersion": "2.0.0",
-      "permissions": ["files"],
-      "dropTypes": ["drop:file", "drop:image"]
+      "permissions": [
+        "files"
+      ],
+      "dropTypes": [
+        "drop:file",
+        "drop:image"
+      ]
     }
   ]
 }
