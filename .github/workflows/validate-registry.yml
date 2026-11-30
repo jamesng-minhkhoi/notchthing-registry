@@ -1,0 +1,23 @@
+name: Validate Registry
+on: [push, pull_request]
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate registry.json schema
+        run: |
+          node -e '
+            const fs = require("fs");
+            const data = JSON.parse(fs.readFileSync("registry.json", "utf8"));
+            if (data.schemaVersion !== 1 || !Array.isArray(data.plugins)) throw new Error("Invalid root schema");
+            const ids = new Set();
+            for (const p of data.plugins) {
+              for (const k of ["id", "name", "author", "description", "repo", "latestVersion", "minHostVersion", "permissions"]) {
+                if (!(k in p)) throw new Error(`Missing ${k} in ${p.id || "unknown"}`);
+              }
+              if (ids.has(p.id)) throw new Error(`Duplicate plugin id: ${p.id}`);
+              ids.add(p.id);
+            }
+            console.log(`Validated ${data.plugins.length} plugins cleanly.`);
+          '
