@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T15:06:03.569Z",
+  "updatedAt": "2026-12-02T16:13:00.000Z",
   "plugins": [
     {
       "id": "com.notchthing.music",
@@ -8,17 +8,12 @@
       "shortName": "Music",
       "author": "notchthing",
       "official": true,
-      "description": "Drop YouTube, Spotify, SoundCloud links or local audio files straight into your MacBook notch.",
+      "description": "Drop YouTube, Spotify, SoundCloud links or local audio straight into your notch.",
       "repo": "jamesng-minhkhoi/notchthing",
       "latestVersion": "1.0.0",
       "minHostVersion": "2.0.0",
-      "permissions": [
-        "files"
-      ],
-      "dropTypes": [
-        "drop:url",
-        "drop:audio"
-      ]
+      "permissions": ["files"],
+      "dropTypes": ["drop:url", "drop:audio"]
     },
     {
       "id": "com.notchthing.focus-timer",
@@ -31,47 +26,36 @@
       "path": "plugins/focus-timer",
       "latestVersion": "1.0.0",
       "minHostVersion": "2.0.0",
-      "permissions": [
-        "notifications",
-        "mcp"
-      ],
+      "permissions": ["notifications", "mcp"],
       "dropTypes": []
     },
     {
       "id": "com.notchthing.agent-monitor",
       "name": "AI Agent Monitor",
-      "shortName": "Agent",
+      "shortName": "Agents",
       "author": "notchthing",
       "official": true,
-      "description": "Live progress and completion alerts pushed via Local MCP from Claude Code, Codex, Cursor, or CI.",
+      "description": "Auto-detects Antigravity, Claude Code, Codex, OpenCode & Pi with monochrome brand marks, live status & account usage.",
       "repo": "jamesng-minhkhoi/notchthing",
       "path": "plugins/agent-monitor",
-      "latestVersion": "1.0.0",
-      "minHostVersion": "2.0.0",
-      "permissions": [
-        "mcp",
-        "notifications"
-      ],
+      "latestVersion": "2.2.0",
+      "minHostVersion": "2.1.0",
+      "permissions": ["mcp", "notifications", "processes"],
       "dropTypes": []
     },
     {
       "id": "com.notchthing.file-shelf",
-      "name": "File Shelf",
-      "shortName": "Shelf",
+      "name": "Pocket",
+      "shortName": "Pocket",
       "author": "notchthing",
       "official": true,
-      "description": "Drag files, PDFs, or images into the notch to stash temporarily and drag out anywhere.",
+      "description": "Unified drag-and-drop & clipboard pocket with 2x2 Visual Mosaic, Stacked Deck, Quick Look, and AirDrop.",
       "repo": "jamesng-minhkhoi/notchthing",
       "path": "plugins/file-shelf",
-      "latestVersion": "1.0.0",
-      "minHostVersion": "2.0.0",
-      "permissions": [
-        "files"
-      ],
-      "dropTypes": [
-        "drop:file",
-        "drop:image"
-      ]
+      "latestVersion": "2.1.0",
+      "minHostVersion": "2.4.0",
+      "permissions": ["files", "clipboard"],
+      "dropTypes": ["drop:file", "drop:image", "drop:text", "drop:url"]
     },
     {
       "id": "com.notchthing.quick-notes",
@@ -79,17 +63,13 @@
       "shortName": "Notes",
       "author": "notchthing",
       "official": true,
-      "description": "Instant persistent scratchpad in your notch — jot down ideas, copy to clipboard, and never lose a thought.",
+      "description": "Two-way macOS Apple Notes sync in your notch — capture directly to Notes.app and browse recent notes.",
       "repo": "jamesng-minhkhoi/notchthing",
       "path": "plugins/quick-notes",
-      "latestVersion": "1.0.0",
-      "minHostVersion": "2.1.0",
-      "permissions": [
-        "clipboard"
-      ],
-      "dropTypes": [
-        "drop:text"
-      ]
+      "latestVersion": "2.0.0",
+      "minHostVersion": "2.4.0",
+      "permissions": ["notes", "clipboard"],
+      "dropTypes": ["drop:text"]
     },
     {
       "id": "com.notchthing.world-clock",
@@ -103,6 +83,20 @@
       "latestVersion": "1.0.0",
       "minHostVersion": "2.1.0",
       "permissions": [],
+      "dropTypes": []
+    },
+    {
+      "id": "com.notchthing.habit-tracker",
+      "name": "Habit Tracker",
+      "shortName": "Habits",
+      "author": "notchthing",
+      "official": true,
+      "description": "HabitKit-inspired daily habit check-ins, streaks, and 26-week heatmaps right in your notch.",
+      "repo": "jamesng-minhkhoi/notchthing",
+      "path": "plugins/habit-tracker",
+      "latestVersion": "1.0.0",
+      "minHostVersion": "2.3.0",
+      "permissions": ["mcp"],
       "dropTypes": []
     }
   ]
