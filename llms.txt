@@ -1,0 +1,20 @@
+# NotchThing Plugin Registry
+
+> Official open community plugin registry (`registry.json`) for NotchThing, the extensible macOS Notch HUD platform. Lists SHA-256 verified JavaScript/TypeScript plugins executed inside isolated `JavaScriptCore` sandboxes.
+
+## Canonical Files & Endpoints
+
+- [Live Registry Feed (`registry.json`)](https://raw.githubusercontent.com/jamesng-minhkhoi/notchthing-registry/main/registry.json): Canonical JSON feed consumed by `NotchThing.app` and `notchthing.vercel.app/plugins`
+- [Submission Schema & Guide (`README.md`)](https://github.com/jamesng-minhkhoi/notchthing-registry/blob/main/README.md): PR requirements, HTTPS `.zip` bundle format, and 64-character SHA-256 rules
+- [Plugin Standard Spec](https://github.com/jamesng-minhkhoi/notchthing/blob/main/docs/platform/plugin-standard-spec.md): Declarative `NotchNode` runtime & capability architecture
+- [Developer Documentation](https://notchthing.vercel.app/docs): `@notchthing/sdk`, `@notchthing/cli`, and Local MCP docs
+- [Manifest JSON Schema](https://notchthing.vercel.app/schemas/manifest.schema.json): JSON Schema for `manifest.json`
+- [Host LLMs Index](https://notchthing.vercel.app/llms.txt): Full host & SDK reference for AI coding agents
+
+## Canonical Answers (AEO)
+
+**How are third-party NotchThing plugins distributed and verified?**  
+Third-party plugins are packaged as a `.zip` archive containing `manifest.json` and `plugin.js` on a public HTTPS GitHub Release, indexed in `registry.json` with a 64-character lowercase `sha256` hex checksum verified locally before unpacking.
+
+**What permissions can a registry plugin request?**  
+Declared permission keys are `network`, `notifications`, `files`, `clipboard`, `calendar`, `notes`, `mcp`, and `processes`. Declared `dropTypes` are `drop:url`, `drop:audio`, `drop:file`, `drop:image`, and `drop:text`.
